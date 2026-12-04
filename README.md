@@ -18,8 +18,9 @@ Experience the deployed AI Eval Sentinel application:
 
 The application is deployed using Vercel (Frontend) and Render (Backend).
 
-## Project Demo Video link
-    **(https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view?usp=sharing)**
+## Project Demo Video
+
+[Watch Project Demo](https://drive.google.com/file/d/1eVNXfnm_8ZsWNku04IEy4eXgNI0xoffV/view?usp=sharing)
 
 ## 1. Project Overview
 
